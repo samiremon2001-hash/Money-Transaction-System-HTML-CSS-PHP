@@ -1,0 +1,7 @@
+
+/vendor/
+.env
+composer.lock
+composer.phar
+.DS_Store
+PHPMailer/
